@@ -259,9 +259,10 @@ NEXT_PUBLIC_APP_NAME=YanYu Cloud Sharing E-center
 
 ## 📞 联系我们
 
-- 项目主页: [YanYu Cloud Sharing](https://yanyu.cloud)
-- 技术支持: support@yanyu.cloud
-- 文档中心: [docs.yanyu.cloud](https://docs.yanyu.cloud)
+- 项目主页: [YanYu Cloud Sharing](https://mana.mymgmt.cn)
+- 技术支持: admin@0379.email
+- 文档中心: [docs.mymgmt.cn](https://docs.mymgmt.cn)
+- GitHub: [https://github.com/YY-Nexus/yyc-mana.git]
 
 ## 🙏 致谢
 
